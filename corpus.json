@@ -1,0 +1,21 @@
+{
+ "corpus": "ng/osun/acts",
+ "path": "nigeria/osun/acts",
+ "acts": 1,
+ "future_branch": "future",
+ "publisher": "State Government of Osun",
+ "name": "State of Osun",
+ "code": "NG-OS",
+ "language": "en",
+ "coverage": "1 acts, 1 dated versions from 2015-02-10 to 2015-02-10; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2015-02-10",
+ "record_to": "2026-11-01",
+ "checked_on": "2026-11-01",
+ "record_note": "Publisher: State Government of Osun.",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/sec-0*([0-9]+[a-z]?)\\.md",
+  "cites": "([Ss]ection|s\\.|§) ?{n}([^0-9a-zA-Z]|$)"
+ }
+}
